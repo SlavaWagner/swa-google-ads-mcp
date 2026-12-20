@@ -89,11 +89,7 @@ export async function resolveContext(overrides = {}) {
   const loginCustomerId = normalizeCustomerId(
     overrides.loginCustomerId !== undefined ? overrides.loginCustomerId : config.loginCustomerId
   );
-  const version = (overrides.apiVersion || config.googleAdsVersion || 'v24').trim();
-
-  if (!config.developerToken) {
-    throw new Error('Missing Google Ads developerToken in config.json or GOOGLE_ADS_DEVELOPER_TOKEN env var.');
-  }
+  const version = (overrides.apiVersion || config.googleAdsVersion || 'v26').trim();
 
   const accessToken = await getAccessToken();
 
@@ -113,12 +109,14 @@ export function requireCustomerId(ctx) {
   return ctx.customerId;
 }
 
-function buildHeaders(ctx, accessToken) {
+export function buildHeaders(ctx, accessToken) {
   const headers = {
     'Content-Type': 'application/json',
-    'developer-token': ctx.config.developerToken,
     'Authorization': `Bearer ${accessToken}`
   };
+  if (ctx.config?.developerToken && String(ctx.config.developerToken).trim()) {
+    headers['developer-token'] = String(ctx.config.developerToken).trim();
+  }
   if (ctx.loginCustomerId) {
     headers['login-customer-id'] = ctx.loginCustomerId;
   }

@@ -4,7 +4,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { toMicros, fromMicros, buildDateClause, normalizeCustomerId } from '../src/googleAdsClient.js';
+import { toMicros, fromMicros, buildDateClause, normalizeCustomerId, buildHeaders } from '../src/googleAdsClient.js';
+import { DEFAULT_CONFIG } from '../src/config.js';
 import { validateRsaFields, buildBiddingStrategyPatch } from '../src/tools/mutateTools.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -83,7 +84,17 @@ async function testHelpers() {
   assert.equal(tcpaPatch.payload.maximizeConversions.targetCpaMicros, '26250000');
   assert.equal(tcpaPatch.updateMask, 'maximizeConversions.targetCpaMicros');
 
-  console.log('✔ Unit helper & validation tests passed.');
+  // Google Ads API v26 default & Developer Token retirement checks
+  assert.equal(DEFAULT_CONFIG.googleAdsVersion, 'v26');
+  assert.equal('developerToken' in DEFAULT_CONFIG, false);
+  const headersNoDevToken = buildHeaders({ config: {}, loginCustomerId: '' }, 'TEST_ACCESS_TOKEN');
+  assert.equal(headersNoDevToken.Authorization, 'Bearer TEST_ACCESS_TOKEN');
+  assert.equal('developer-token' in headersNoDevToken, false, 'developer-token header must be omitted when not configured.');
+  const headersWithLegacyOverride = buildHeaders({ config: { developerToken: 'LEGACY_OPT' }, loginCustomerId: '9999999999' }, 'TEST_ACCESS_TOKEN');
+  assert.equal(headersWithLegacyOverride['developer-token'], 'LEGACY_OPT');
+  assert.equal(headersWithLegacyOverride['login-customer-id'], '9999999999');
+
+  console.log('✔ Unit helper, v26 default & no-developer-token validation tests passed.');
 }
 
 async function testAntigravityGuard() {
@@ -117,12 +128,11 @@ async function testLiveMcpStdioProtocol() {
     tempCfgPath,
     JSON.stringify({
       customerId: '1234567890',
-      developerToken: 'TEST_DEV_TOKEN',
       clientId: 'TEST_CLIENT_ID',
       clientSecret: 'TEST_CLIENT_SECRET',
       accessToken: 'TEST_ACCESS_TOKEN',
       tokenExpiry: Date.now() + 3600 * 1000,
-      googleAdsVersion: 'v24'
+      googleAdsVersion: 'v26'
     })
   );
 
@@ -218,6 +228,13 @@ async function testLiveMcpStdioProtocol() {
     for (const t of listResp.result.tools) {
       assert.equal(t.inputSchema?.type, 'object', `Tool ${t.name} must expose JSON Schema object inputSchema.`);
     }
+
+    // Verify v26 Keyword Planner Forecast schema removed deprecated v25/v24 fields
+    const forecastTool = listResp.result.tools.find((t) => t.name === 'keyword_planner_forecast_metrics');
+    assert.ok(forecastTool, 'keyword_planner_forecast_metrics tool must be registered.');
+    assert.equal('keyword_plan_network' in (forecastTool.inputSchema?.properties || {}), false);
+    assert.equal('conversion_rate' in (forecastTool.inputSchema?.properties || {}), false);
+    assert.equal('max_cpc_bid' in (forecastTool.inputSchema?.properties?.keywords?.items?.properties || {}), false);
 
     const callPayload = JSON.parse(callResp.result.content[0].text);
     assert.equal(callPayload.dryRunPreview, true);

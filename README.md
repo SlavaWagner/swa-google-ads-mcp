@@ -40,7 +40,7 @@
 - **56 Native MCP Tools** built with `@modelcontextprotocol/sdk` (`StdioServerTransport`) and strict `zod` schemas:
   - **5 Core & Discovery Tools**: Accessible accounts, MCC hierarchy, account metadata, arbitrary `googleAds:searchStream` GAQL execution, and `googleAdsFields:search` schema introspection.
   - **22 Reporting Inventory Tools**: Every core report (Campaign, Ad Group, Ad, Asset Group, Keyword, Search Term, Times/Hour/Day, Location, Impression Share, Change History) plus Audiences, Placements, Assets/Extensions, Demographics, Devices, Landing Pages, Conversion Actions, Recommendations, Budgets/Bidding Strategies, Shared Negative Lists, Shopping/PMax Search Term Insights, and Policy Diagnostics.
-  - **5 Research & Planning Tools**: Keyword Planner Idea generation (`generateKeywordIdeas`), Historical Search Volume & CPC metrics (`generateKeywordHistoricalMetrics`), Campaign Forecasting (`generateKeywordForecastMetrics` across v22–v26), Geo Target Constant suggestions (`geoTargetConstants:suggest`), and Customer/Google Audience taxonomy lookup.
+  - **5 Research & Planning Tools**: Keyword Planner Idea generation (`generateKeywordIdeas`), Historical Search Volume & CPC metrics (`generateKeywordHistoricalMetrics`), Campaign Forecasting (`generateKeywordForecastMetrics` for Google Ads API **v26**), Geo Target Constant suggestions (`geoTargetConstants:suggest`), and Customer/Google Audience taxonomy lookup.
   - **24 Mutate / Create / Exclude Tools**: Atomic `googleAds:mutate` and resource-specific `:mutate` workflows for Campaign + Budget creation, Ad Group creation, RSA/Call/Display Ad creation (with pre-flight 30/90-char validation), PMax Asset Group + Signal creation, Custom & Remarketing Audiences, Keyword batches, 4-scope Negative Search Term exclusion, Display/YouTube Placement exclusion, Location & Proximity Radius targeting, auto-detecting Target CPA & Target ROAS adjustments, Asset uploads (image/text/sitelink/callout/snippet/call), Ad Schedules, Portfolio Bidding Strategies, Entity Status toggles, Ad Copy updates, Shared Sets, Labels, Conversion Actions, Offline Click Conversions (`GCLID`/`GBRAID`/`WBRAID`), and Recommendation Apply/Dismiss.
 - **Drop-In Authentication Parity with `ai-ads-pipeline`**:
   - Uses the exact same `config.json` credential structure, Google OAuth2 localhost loopback flow on **port `8085`** (`http://localhost:8085`), automatic 300-second pre-expiry OAuth2 token refresh + 401 retry recovery, and environment variable overrides.
@@ -48,14 +48,32 @@
 
 ---
 
-## Prerequisites
+## Prerequisites & Google Cloud OAuth2 Setup (Google Ads API v26)
+
+> **Developer Token Retired (September 9, 2026):** Google officially retired Google Ads API Developer Tokens on **September 9, 2026**. **No Developer Token and no MCC (Manager) account are required.** API access levels and daily quotas are now managed directly through your **Google Cloud Project**.
+
+### Requirements
 
 1. **Node.js `>= 18`** (ESM native, tested on Node 24)
 2. **Google Antigravity CLI (`agy`)** installed and active
-3. **Google Ads API Credentials** (same setup as `ai-ads-pipeline`):
-   - **Google Ads Developer Token** (Standard or Explorer/Basic Access in Google Ads Manager → Tools → API Center)
-   - **OAuth2 Desktop App Client ID & Client Secret** from Google Cloud Console (with Google Ads API enabled)
-   - Redirect URI **`http://localhost:8085`** (OAuth2 loopback Desktop/Web client)
+3. **Google Cloud Project with Google Ads API (v26) & OAuth 2.0 Credentials**
+
+### Step-by-Step Google Cloud Console & OAuth Consent Screen Setup
+
+1. **Create or select a Google Cloud Project** at [https://console.cloud.google.com/](https://console.cloud.google.com/).
+2. **Enable the Google Ads API**: Go to **APIs & Services → Library**, search for **Google Ads API**, and click **Enable**.
+3. **Choose your API Access Level**: Open **Google Cloud Console → Google Ads API → Overview**:
+   - **Test Access** is enabled automatically (15,000 operations/day on Google Ads test accounts).
+   - Apply directly in the Cloud Console for **Explorer Access** (2,880 ops/day on live accounts, usually auto-approved), **Basic Access** (15,000 ops/day, requires brand verification), or **Standard Access** (unlimited).
+4. **Configure the OAuth Consent Screen** (**Google Auth Platform → Branding / Audience / Data Access**):
+   - Choose **External** (or **Internal** for Google Workspace organizations).
+   - Enter your **App name** and **User support / Developer contact email**.
+   - Under **Data Access → Add or remove scopes**, add `https://www.googleapis.com/auth/adwords`.
+   - Under **Audience → Test users**, add the Google account email that has access to your Google Ads account (required while the app is in External Testing mode).
+5. **Create an OAuth 2.0 Client ID** (**Google Auth Platform → Clients → Create Client**):
+   - Select **Desktop app** (recommended), or **Web application** with Authorized redirect URI `http://localhost:8085`.
+   - Copy your **`clientId`** and **`clientSecret`**.
+6. **Connect with your Google Ads `customerId`**: Run `swa-google-ads-mcp setup` with your 10-digit `customerId` (and optional `loginCustomerId` only if accessing a client account through an MCC). **No Developer Token is needed!**
 
 ---
 
@@ -86,14 +104,13 @@ swa-google-ads-mcp setup
 npm run setup
 ```
 
-The wizard configures `config.json`:
+The wizard configures `config.json` (no Developer Token required):
 1. Default Google Ads Customer ID (`1234567890`, hyphens stripped automatically)
-2. Optional MCC Manager `loginCustomerId`
-3. Google Ads `developerToken`
-4. Google Cloud `clientId` & `clientSecret`
-5. Target Google Ads REST API Version (default: `v24`)
-6. Launches the browser OAuth2 loopback flow on `http://localhost:8085` (scope `https://www.googleapis.com/auth/adwords`) and saves your `refreshToken` & `accessToken`
-7. Automatically registers `swa-google-ads-mcp` into `~/.gemini/config/mcp_config.json`
+2. Optional MCC Manager `loginCustomerId` (only if accessing through an MCC)
+3. Google Cloud OAuth2 `clientId` & `clientSecret`
+4. Target Google Ads REST API Version (default: `v26`)
+5. Launches the browser OAuth2 loopback flow on `http://localhost:8085` (scope `https://www.googleapis.com/auth/adwords`) and saves your `refreshToken` & `accessToken`
+6. Automatically registers `swa-google-ads-mcp` into `~/.gemini/config/mcp_config.json`
 
 ### 3. Manual / Existing `config.json` & Antigravity Registration
 
@@ -138,12 +155,12 @@ All `config.json` values can also be supplied or overridden via environment vari
 
 - `SWA_GOOGLE_ADS_CONFIG` — custom path to `config.json`
 - `GOOGLE_ADS_CUSTOMER_ID`
-- `GOOGLE_ADS_LOGIN_CUSTOMER_ID`
-- `GOOGLE_ADS_DEVELOPER_TOKEN`
+- `GOOGLE_ADS_LOGIN_CUSTOMER_ID` (optional — only when accessing via an MCC)
 - `GOOGLE_ADS_CLIENT_ID`
 - `GOOGLE_ADS_CLIENT_SECRET`
 - `GOOGLE_ADS_REFRESH_TOKEN`
-- `GOOGLE_ADS_API_VERSION` (default: `v24`)
+- `GOOGLE_ADS_API_VERSION` (default: `v26`)
+- `GOOGLE_ADS_DEVELOPER_TOKEN` *(optional legacy override only — not required since Sept 9, 2026)*
 
 ---
 
@@ -192,7 +209,7 @@ All `config.json` values can also be supplied or overridden via environment vari
 | :--- | :---: | :--- | :--- |
 | `keyword_planner_generate_ideas` | Read | `customers/{cid}:generateKeywordIdeas` | Generates keyword ideas from seed keywords, URL, or both with volume & CPC ranges. |
 | `keyword_planner_historical_metrics` | Read | `customers/{cid}:generateKeywordHistoricalMetrics` | Exact monthly search volume, competition, top-of-page low/high bids & avg CPC for candidate keywords. |
-| `keyword_planner_forecast_metrics` | Read | `customers/{cid}:generateKeywordForecastMetrics` | Simulates future clicks, impressions, cost & conversions across bidding strategies (v22–v26 aware). |
+| `keyword_planner_forecast_metrics` | Read | `customers/{cid}:generateKeywordForecastMetrics` | Simulates future clicks, cost, average CPC & conversions across bidding strategies (Google Ads API v26). |
 | `suggest_geo_targets` | Read | `geoTargetConstants:suggest` | Resolves city, region, postal, or country names into canonical `geoTargetConstants/{id}`. |
 | `search_audience_segments` | Read | `user_list`, `custom_audience`, `combined_audience`, `user_interest`, `life_event`, `detailed_demographic` | Discovers segment IDs before attaching targeting or PMax signals. |
 

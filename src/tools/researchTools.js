@@ -24,11 +24,6 @@ function normalizeLanguageConstant(languageId) {
   return str.startsWith('languageConstants/') ? str : `languageConstants/${str}`;
 }
 
-function parseApiMajorVersion(versionStr) {
-  const m = String(versionStr || 'v24').match(/(\d+)/);
-  return m ? Number(m[1]) : 24;
-}
-
 function formatKeywordIdeaMetrics(m = {}) {
   return {
     avgMonthlySearches: m.avgMonthlySearches !== undefined ? Number(m.avgMonthlySearches) : null,
@@ -200,13 +195,13 @@ export function registerResearchTools(server) {
     })
   );
 
-  // 3. Keyword Planner: Forecast Metrics
+  // 3. Keyword Planner: Forecast Metrics (Google Ads API v26)
   server.registerTool(
     'keyword_planner_forecast_metrics',
     {
-      title: 'Keyword Planner: Forecast Clicks, Impressions, Cost & Conversions',
+      title: 'Keyword Planner: Forecast Clicks, Cost & Conversions',
       description:
-        'Calls KeywordPlanIdeaService.generateKeywordForecastMetrics with an inline campaign configuration (bidding strategy, match types, geo & language targets, and forecast date window) to estimate future performance.',
+        'Calls KeywordPlanIdeaService.generateKeywordForecastMetrics (Google Ads API v26) with an inline campaign configuration (bidding strategy, match types, geo & language targets, and forecast date window) to estimate future clicks, cost, average CPC, and conversions.',
       inputSchema: {
         customer_id: z.string().optional(),
         login_customer_id: z.string().optional(),
@@ -214,8 +209,7 @@ export function registerResearchTools(server) {
           .array(
             z.object({
               text: z.string().min(1),
-              match_type: z.enum(['EXACT', 'PHRASE', 'BROAD']).default('PHRASE'),
-              max_cpc_bid: z.number().positive().optional().describe('Only used on API v23 or lower with MANUAL_CPC.')
+              match_type: z.enum(['EXACT', 'PHRASE', 'BROAD']).default('PHRASE')
             })
           )
           .min(1)
@@ -226,10 +220,8 @@ export function registerResearchTools(server) {
           .default('MANUAL_CPC'),
         max_cpc_bid: z.number().positive().optional().describe('Required/recommended for MANUAL_CPC and optional cap for MAXIMIZE_CLICKS (currency units).'),
         daily_target_spend: z.number().positive().optional().describe('Daily budget target for MAXIMIZE_CLICKS or MAXIMIZE_CONVERSIONS (currency units).'),
-        conversion_rate: z.number().positive().max(1).optional().describe('Optional assumed conversion rate (0..1, e.g. 0.05 for 5%).'),
         geo_target_ids: z.array(z.string()).optional().describe('Geo target constant IDs (e.g. ["2276"]).'),
         language_id: z.string().optional().default('1000').describe('Language constant ID (e.g. "1001" German, "1000" English).'),
-        keyword_plan_network: z.enum(['GOOGLE_SEARCH', 'GOOGLE_SEARCH_AND_PARTNERS']).optional().default('GOOGLE_SEARCH'),
         forecast_start_date: z.string().optional().describe('Future YYYY-MM-DD start date (within 1 year). Defaults to API default next week if omitted.'),
         forecast_end_date: z.string().optional().describe('Future YYYY-MM-DD end date.'),
         api_version: z.string().optional()
@@ -243,7 +235,6 @@ export function registerResearchTools(server) {
         apiVersion: args.api_version
       });
       const cid = requireCustomerId(ctx);
-      const majorVer = parseApiMajorVersion(ctx.version);
 
       let biddingStrategyObj;
       if (args.bidding_strategy === 'MANUAL_CPC') {
@@ -271,35 +262,18 @@ export function registerResearchTools(server) {
       const langConst = normalizeLanguageConstant(args.language_id || '1000');
 
       const campaign = {
-        keywordPlanNetwork: args.keyword_plan_network,
         biddingStrategy: biddingStrategyObj,
-        languageConstants: [langConst]
-      };
-      if (args.conversion_rate !== undefined) {
-        campaign.conversionRate = args.conversion_rate;
-      }
-
-      if (majorVer >= 24) {
-        campaign.geoTargetConstants = geoConstants;
-        campaign.adGroups = [
+        languageConstants: [langConst],
+        geoTargetConstants: geoConstants,
+        adGroups: [
           {
             keywords: args.keywords.map((k) => ({
               text: k.text,
               matchType: k.match_type
             }))
           }
-        ];
-      } else {
-        campaign.geoModifiers = geoConstants.map((g) => ({ geoTargetConstant: g }));
-        campaign.adGroups = [
-          {
-            biddableKeywords: args.keywords.map((k) => ({
-              keyword: { text: k.text, matchType: k.match_type },
-              ...(k.max_cpc_bid ? { maxCpcBidMicros: toMicros(k.max_cpc_bid) } : {})
-            }))
-          }
-        ];
-      }
+        ]
+      };
 
       const body = { campaign };
       if (args.forecast_start_date && args.forecast_end_date) {
@@ -325,12 +299,10 @@ export function registerResearchTools(server) {
         customerId: cid,
         apiVersion: ctx.version,
         campaignForecastMetrics: {
-          impressions: cm.impressions ?? null,
           clicks: cm.clicks ?? null,
           cost: cm.costMicros ? fromMicros(cm.costMicros) : null,
           costMicros: cm.costMicros || null,
           averageCpc: cm.averageCpcMicros ? fromMicros(cm.averageCpcMicros) : null,
-          ctr: cm.ctr ?? null,
           conversions: cm.conversions ?? null
         },
         rawResponse: data

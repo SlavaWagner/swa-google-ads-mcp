@@ -11,11 +11,10 @@ export const CONFIG_PATH = process.env.SWA_GOOGLE_ADS_CONFIG
 
 export const DEFAULT_CONFIG = {
   customerId: '',
-  developerToken: '',
   clientId: '',
   clientSecret: '',
   refreshToken: '',
-  googleAdsVersion: 'v24',
+  googleAdsVersion: 'v26',
   loginCustomerId: '',
   accessToken: '',
   tokenExpiry: 0
@@ -60,11 +59,13 @@ export function saveConfig(config) {
     }
     const clean = {
       customerId: config.customerId || '',
-      developerToken: config.developerToken || '',
+      ...(config.developerToken && String(config.developerToken).trim()
+        ? { developerToken: String(config.developerToken).trim() }
+        : {}),
       clientId: config.clientId || '',
       clientSecret: config.clientSecret || '',
       refreshToken: config.refreshToken || '',
-      googleAdsVersion: config.googleAdsVersion || 'v24',
+      googleAdsVersion: config.googleAdsVersion || 'v26',
       loginCustomerId: config.loginCustomerId || '',
       accessToken: config.accessToken || '',
       tokenExpiry: config.tokenExpiry || 0

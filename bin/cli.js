@@ -83,11 +83,11 @@ program
 
 program
   .command('setup')
-  .description('Interactive setup for Google Ads credentials (OAuth2 + Developer Token) & Antigravity registration')
+  .description('Interactive setup for Google Ads credentials (Google Cloud OAuth2, no Developer Token required) & Antigravity registration')
   .action(async () => {
     const current = getConfig();
     console.log(chalk.bold.cyan('\n=== SWA Google Ads MCP — Interactive Setup ==='));
-    console.log(chalk.gray('Note: Uses the same config.json schema & OAuth2 flow (port 8085) as ai-ads-pipeline.\n'));
+    console.log(chalk.gray('Note: Google retired Developer Tokens on Sept 9, 2026 — only Google Cloud OAuth2 + Customer ID are required.\n'));
 
     const customerId = await input({
       message: 'Default Google Ads Customer ID (10 digits, hyphens OK):',
@@ -95,13 +95,8 @@ program
     });
 
     const loginCustomerId = await input({
-      message: 'Manager MCC Login Customer ID (optional if direct account):',
+      message: 'Manager MCC Login Customer ID (optional — only if accessing through an MCC):',
       default: current.loginCustomerId || ''
-    });
-
-    const developerToken = await input({
-      message: 'Google Ads Developer Token:',
-      default: current.developerToken || ''
     });
 
     const clientId = await input({
@@ -118,17 +113,16 @@ program
 
     const googleAdsVersion = await input({
       message: 'Google Ads REST API Version:',
-      default: current.googleAdsVersion || 'v24'
+      default: current.googleAdsVersion || 'v26'
     });
 
     const updated = {
       ...current,
       customerId: customerId.replace(/-/g, '').trim(),
       loginCustomerId: loginCustomerId.replace(/-/g, '').trim(),
-      developerToken: developerToken.trim(),
       clientId: clientId.trim(),
       clientSecret: clientSecret ? clientSecret.trim() : current.clientSecret,
-      googleAdsVersion: googleAdsVersion.trim() || 'v24'
+      googleAdsVersion: googleAdsVersion.trim() || 'v26'
     };
 
     if (!saveConfig(updated)) {
@@ -227,10 +221,10 @@ program
 
     console.log(chalk.bold.cyan('\n=== SWA Google Ads MCP — Diagnostics ===\n'));
     console.log(`Config File:       ${CONFIG_PATH} ${fs.existsSync(CONFIG_PATH) ? chalk.green('(exists)') : chalk.yellow('(missing)')}`);
-    console.log(`API Version:       ${chalk.white(cfg.googleAdsVersion || 'v24')}`);
+    console.log(`API Version:       ${chalk.white(cfg.googleAdsVersion || 'v26')}`);
     console.log(`Customer ID:       ${cfg.customerId ? chalk.green(cfg.customerId) : chalk.yellow('(not set)')}`);
     console.log(`Login Customer ID: ${cfg.loginCustomerId ? chalk.green(cfg.loginCustomerId) : chalk.gray('(none)')}`);
-    console.log(`Developer Token:   ${maskSecret(cfg.developerToken)}`);
+    console.log(`Auth Mode:         ${chalk.green('Google Cloud OAuth2 (No Developer Token Required)')}`);
     console.log(`OAuth Client ID:   ${maskSecret(cfg.clientId)}`);
     console.log(`Refresh Token:     ${maskSecret(cfg.refreshToken)}`);
     console.log(

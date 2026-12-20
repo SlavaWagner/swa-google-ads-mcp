@@ -172,8 +172,8 @@ export function registerMutateTools(server) {
         target_search_network: z.boolean().optional().default(false),
         target_content_network: z.boolean().optional().default(false),
         url_expansion_opt_out: z.boolean().optional().describe('Performance Max Final URL expansion opt-out flag.'),
-        start_date: z.string().optional().describe('Optional campaign start date YYYY-MM-DD.'),
-        end_date: z.string().optional().describe('Optional campaign end date YYYY-MM-DD.'),
+        start_date: z.string().optional().describe('Optional campaign start date YYYY-MM-DD (or YYYY-MM-DD HH:mm:ss); mapped to v26 startDateTime.'),
+        end_date: z.string().optional().describe('Optional campaign end date YYYY-MM-DD (or YYYY-MM-DD HH:mm:ss); mapped to v26 endDateTime.'),
         positive_geo_target_type: z
           .enum(['PRESENCE_OR_INTEREST', 'PRESENCE', 'SEARCH_INTEREST'])
           .optional()
@@ -183,7 +183,7 @@ export function registerMutateTools(server) {
           .enum(['DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING', 'CONTAINS_EU_POLITICAL_ADVERTISING'])
           .optional()
           .default('DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING')
-          .describe('Required EU Political Advertising declaration on Google Ads API v19+/v24.'),
+          .describe('Required EU Political Advertising declaration on Google Ads API v26.'),
         tracking_url_template: z.string().optional(),
         final_url_suffix: z.string().optional(),
         merchant_id: z.string().optional().describe('Optional Merchant Center ID for Shopping / PMax Retail.'),
@@ -261,8 +261,16 @@ export function registerMutateTools(server) {
         };
       }
 
-      if (args.start_date) campaignObj.startDate = args.start_date;
-      if (args.end_date) campaignObj.endDate = args.end_date;
+      if (args.start_date) {
+        campaignObj.startDateTime = args.start_date.includes(' ')
+          ? args.start_date
+          : `${args.start_date} 00:00:00`;
+      }
+      if (args.end_date) {
+        campaignObj.endDateTime = args.end_date.includes(' ')
+          ? args.end_date
+          : `${args.end_date} 23:59:59`;
+      }
       if (args.tracking_url_template) campaignObj.trackingUrlTemplate = args.tracking_url_template;
       if (args.final_url_suffix) campaignObj.finalUrlSuffix = args.final_url_suffix;
 

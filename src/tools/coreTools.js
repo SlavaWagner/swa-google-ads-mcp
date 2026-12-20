@@ -15,7 +15,7 @@ export function registerCoreTools(server) {
       description:
         'Lists all Google Ads customer IDs accessible by the authenticated OAuth2 user via customers:listAccessibleCustomers.',
       inputSchema: {
-        api_version: z.string().optional().describe('Optional Google Ads API version override (e.g. v24).')
+        api_version: z.string().optional().describe('Optional Google Ads API version override (e.g. v26).')
       },
       annotations: { readOnlyHint: true }
     },
