@@ -27,6 +27,16 @@
 
 ## Architecture & Highlights
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/system-circuit-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/images/system-circuit.png">
+    <img src="docs/images/system-circuit.png" alt="Google Ads MCP selbst bauen — Antigravity CLI System Circuit" width="100%">
+  </picture>
+  <br>
+  <em>System Circuit Architecture — <a href="docs/system-circuit.html">View interactive standalone widget</a></em>
+</p>
+
 - **56 Native MCP Tools** built with `@modelcontextprotocol/sdk` (`StdioServerTransport`) and strict `zod` schemas:
   - **5 Core & Discovery Tools**: Accessible accounts, MCC hierarchy, account metadata, arbitrary `googleAds:searchStream` GAQL execution, and `googleAdsFields:search` schema introspection.
   - **22 Reporting Inventory Tools**: Every core report (Campaign, Ad Group, Ad, Asset Group, Keyword, Search Term, Times/Hour/Day, Location, Impression Share, Change History) plus Audiences, Placements, Assets/Extensions, Demographics, Devices, Landing Pages, Conversion Actions, Recommendations, Budgets/Bidding Strategies, Shared Negative Lists, Shopping/PMax Search Term Insights, and Policy Diagnostics.

@@ -1,0 +1,540 @@
+<svg width="1420" height="618" id="chart-svg" class="swa-circuit-svg" viewBox="0 0 1420 618" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .dbt-node { fill: #0F131B; stroke: #1E2430; stroke-width: 1.3; }
+    .root-node { stroke: #F8FAFC; stroke-width: 1.6; }
+    .dbt-node-icon { fill: #141923; stroke: #1E2430; stroke-width: 0.9; }
+    .badge-obsidian { fill: #1E293B; stroke: #475569; stroke-width: 1; }
+  </style>
+  <rect x="0.75" y="0.75" width="1418.5" height="616.5" rx="10" fill="#0B0D12" stroke="#1E2430" stroke-width="1.5"/>
+  <defs>
+    <marker id="mcp-arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#159A35"/>
+    </marker>
+    <marker id="mcp-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="mcp-arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== TWO MAIN PILLAR CONTAINERS ==================== -->
+  <!-- Left Branch: 1. REPORTING INVENTAR (x=24..532, w=508, y=122..598, h=476) -->
+  <rect x="24" y="122" width="508" height="476" rx="10" fill="rgba(21, 154, 53, 0.05)" stroke="rgba(34, 197, 94, 0.35)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="138" y="111" width="280" height="22" rx="4" fill="#159A35"/>
+  <text x="278" y="125.5" fill="#FFFFFF" font-size="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.06em" text-anchor="middle">1. REPORTING INVENTAR (10)</text>
+
+  <!-- Right Branch: 2. MUTATE-ERSTELLUNGS-FUNKTIONEN (x=564..1396, w=832, y=122..598, h=476) -->
+  <rect x="564" y="122" width="832" height="476" rx="10" fill="rgba(37, 99, 235, 0.05)" stroke="rgba(96, 165, 250, 0.35)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <rect x="815" y="111" width="330" height="22" rx="4" fill="#2563EB"/>
+  <text x="980" y="125.5" fill="#FFFFFF" font-size="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.06em" text-anchor="middle">2. MUTATE-ERSTELLUNGS-FUNKTIONEN (13)</text>
+
+  <!-- ==================== TOP ROOT DISTRIBUTION BUS ==================== -->
+  <path d="M 710 78 L 710 93" stroke="#F8FAFC" stroke-width="2.2" fill="none"/>
+  <path d="M 710 93 C 460 93, 278 91, 278 111" stroke="#159A35" stroke-width="2" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 710 93 C 860 93, 980 91, 980 111" stroke="#2563EB" stroke-width="2" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <!-- ==================== LEFT PILLAR: CENTRAL VERTICAL GAQL BUS SPINE ==================== -->
+  <path d="M 278 133 L 278 546" stroke="#159A35" stroke-width="2" fill="none"/>
+
+  <circle cx="278" cy="186" r="3.2" fill="#159A35"/>
+  <path d="M 278 186 L 263 186" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 278 186 L 293 186" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+
+  <circle cx="278" cy="276" r="3.2" fill="#159A35"/>
+  <path d="M 278 276 L 263 276" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 278 276 L 293 276" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+
+  <circle cx="278" cy="366" r="3.2" fill="#159A35"/>
+  <path d="M 278 366 L 263 366" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 278 366 L 293 366" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+
+  <circle cx="278" cy="456" r="3.2" fill="#159A35"/>
+  <path d="M 278 456 L 263 456" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 278 456 L 293 456" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+
+  <circle cx="278" cy="546" r="3.2" fill="#159A35"/>
+  <path d="M 278 546 L 263 546" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+  <path d="M 278 546 L 293 546" stroke="#159A35" stroke-width="1.6" fill="none" marker-end="url(#mcp-arr-green)"/>
+
+  <!-- Top horizontal distribution rail into 3 columns -->
+  <path d="M 980 133 L 980 144" stroke="#2563EB" stroke-width="2" fill="none"/>
+  <path d="M 708 144 L 1252 144" stroke="#2563EB" stroke-width="2" fill="none"/>
+  <circle cx="980" cy="144" r="3.2" fill="#2563EB"/>
+  <path d="M 708 144 L 708 156" stroke="#2563EB" stroke-width="1.8" fill="none" marker-end="url(#mcp-arr-blue)"/>
+  <path d="M 980 144 L 980 156" stroke="#2563EB" stroke-width="1.8" fill="none" marker-end="url(#mcp-arr-blue)"/>
+  <path d="M 1252 144 L 1252 156" stroke="#2563EB" stroke-width="1.8" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 708 214 L 708 246" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 980 214 L 980 246" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 1252 214 L 1252 246" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 708 304 L 708 336" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 980 304 L 980 336" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 1252 304 L 1252 336" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 708 394 L 708 426" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 980 394 L 980 426" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <path d="M 1252 394 L 1252 426" stroke="#2563EB" stroke-width="1.7" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <!-- Collector rail Row 3 -> Row 4 centered (avoids top-right corner badge) -->
+  <path d="M 708 484 L 708 500 L 1252 500 L 1252 484" stroke="#2563EB" stroke-width="1.8" fill="none"/>
+  <circle cx="980" cy="500" r="3.2" fill="#2563EB"/>
+  <path d="M 980 484 L 980 516" stroke="#2563EB" stroke-width="1.9" fill="none" marker-end="url(#mcp-arr-blue)"/>
+
+  <!-- ==================== CROSS-PILLAR BRIDGE (GAQL READ -> MUTATE WRITE) ==================== -->
+  <path d="M 532 231 L 562 231" stroke="#7C3AED" stroke-width="1.9" stroke-dasharray="4 3" fill="none" marker-end="url(#mcp-arr-purple)"/>
+  <circle cx="532" cy="231" r="2.8" fill="#7C3AED"/>
+  <path d="M 532 456 L 562 456" stroke="#7C3AED" stroke-width="1.9" stroke-dasharray="4 3" fill="none" marker-end="url(#mcp-arr-purple)"/>
+  <circle cx="532" cy="456" r="2.8" fill="#7C3AED"/>
+
+  <g class="node-group">
+    <rect class="dbt-node root-node" x="450" y="20" width="520" height="58" rx="8"/>
+    <rect class="dbt-node-icon" x="462.0" y="31.0" width="36" height="36" rx="6"/>
+    <g transform="translate(467.00, 37.86) scale(0.1857)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect class="dbt-node-icon" x="922.0" y="31.0" width="36" height="36" rx="6"/>
+    <g transform="translate(925.00, 34.00) scale(1.250)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect class="badge-obsidian" x="776" y="12.5" width="184" height="15" rx="3"/>
+    <text x="868.0" y="22.7" fill="#FFFFFF" font-size="7.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.05em" text-anchor="middle">ANTIGRAVITY CLI · CUSTOM MCP</text>
+    <text x="710.0" y="54.9" fill="#F8FAFC" font-size="16.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="800" text-anchor="middle">Google Ads MCP selbst bauen</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="42" y="158" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="51.0" y="171.0" width="30" height="30" rx="5"/>
+    <g transform="translate(54.00, 174.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="184" y="151" width="68" height="15" rx="3" fill="#2563EB"/>
+    <text x="218.0" y="161.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">CAMPAIGN</text>
+    <text x="91.0" y="190.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Campaign Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="296" y="158" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="305.0" y="171.0" width="30" height="30" rx="5"/>
+    <g transform="translate(308.00, 174.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="438" y="151" width="68" height="15" rx="3" fill="#2563EB"/>
+    <text x="472.0" y="161.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">AD GROUP</text>
+    <text x="345.0" y="190.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Ad Group Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="42" y="248" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="51.0" y="261.0" width="30" height="30" rx="5"/>
+    <g transform="translate(54.00, 264.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="204" y="241" width="48" height="15" rx="3" fill="#159A35"/>
+    <text x="228.0" y="251.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">ADS</text>
+    <text x="91.0" y="280.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Ad Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="296" y="248" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="305.0" y="261.0" width="30" height="30" rx="5"/>
+    <g transform="translate(308.00, 264.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="454" y="241" width="52" height="15" rx="3" fill="#159A35"/>
+    <text x="480.0" y="251.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">PMAX</text>
+    <text x="345.0" y="280.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Asset Group Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="42" y="338" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="51.0" y="351.0" width="30" height="30" rx="5"/>
+    <g transform="translate(54.00, 354.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="184" y="331" width="68" height="15" rx="3" fill="#7C3AED"/>
+    <text x="218.0" y="341.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">KEYWORDS</text>
+    <text x="91.0" y="370.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Keyword Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="296" y="338" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="305.0" y="351.0" width="30" height="30" rx="5"/>
+    <g transform="translate(308.00, 354.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="444" y="331" width="62" height="15" rx="3" fill="#7C3AED"/>
+    <text x="475.0" y="341.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">QUERIES</text>
+    <text x="345.0" y="370.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Search Term Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="42" y="428" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="51.0" y="441.0" width="30" height="30" rx="5"/>
+    <g transform="translate(54.00, 444.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="184" y="421" width="68" height="15" rx="3" fill="#D97706"/>
+    <text x="218.0" y="431.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">SCHEDULE</text>
+    <text x="91.0" y="460.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Times Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="296" y="428" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="305.0" y="441.0" width="30" height="30" rx="5"/>
+    <g transform="translate(308.00, 444.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="458" y="421" width="48" height="15" rx="3" fill="#D97706"/>
+    <text x="482.0" y="431.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">GEO</text>
+    <text x="345.0" y="460.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Location Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="42" y="518" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="51.0" y="531.0" width="30" height="30" rx="5"/>
+    <g transform="translate(54.00, 534.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="190" y="511" width="62" height="15" rx="3" fill="#2563EB"/>
+    <text x="221.0" y="521.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">AUCTION</text>
+    <text x="91.0" y="550.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Impression Share Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="296" y="518" width="218" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="305.0" y="531.0" width="30" height="30" rx="5"/>
+    <g transform="translate(308.00, 534.00) scale(1.000)">
+      <line x1="6.4" y1="18.2" x2="12.0" y2="5.6" stroke="#FBBC04" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="12.0" y1="5.6" x2="17.6" y2="18.2" stroke="#4285F4" stroke-width="5.2" stroke-linecap="round"/>
+      <circle cx="6.4" cy="18.2" r="2.65" fill="#0F9D58"/>
+    </g>
+    <rect x="436" y="511" width="70" height="15" rx="3" fill="#7C3AED"/>
+    <text x="471.0" y="521.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">AUDIT LOG</text>
+    <text x="345.0" y="550.0" fill="#F8FAFC" font-size="11.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Change History Report</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="582" y="158" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="591.0" y="171.0" width="30" height="30" rx="5"/>
+    <g transform="translate(596.00, 177.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="758" y="151" width="68" height="15" rx="3" fill="#2563EB"/>
+    <text x="792.0" y="161.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">CAMPAIGN</text>
+    <text x="631.0" y="190.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Campaign Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="854" y="158" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="863.0" y="171.0" width="30" height="30" rx="5"/>
+    <g transform="translate(868.00, 177.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1030" y="151" width="68" height="15" rx="3" fill="#2563EB"/>
+    <text x="1064.0" y="161.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">AD GROUP</text>
+    <text x="903.0" y="190.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Ad Group Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="1126" y="158" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="1135.0" y="171.0" width="30" height="30" rx="5"/>
+    <g transform="translate(1140.00, 177.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1322" y="151" width="48" height="15" rx="3" fill="#159A35"/>
+    <text x="1346.0" y="161.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">ADS</text>
+    <text x="1175.0" y="190.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Ad Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="582" y="248" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="591.0" y="261.0" width="30" height="30" rx="5"/>
+    <g transform="translate(596.00, 267.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="774" y="241" width="52" height="15" rx="3" fill="#159A35"/>
+    <text x="800.0" y="251.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">PMAX</text>
+    <text x="631.0" y="280.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Asset Group Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="854" y="248" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="863.0" y="261.0" width="30" height="30" rx="5"/>
+    <g transform="translate(868.00, 267.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1026" y="241" width="72" height="15" rx="3" fill="#2563EB"/>
+    <text x="1062.0" y="251.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">AUDIENCES</text>
+    <text x="903.0" y="280.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Audience Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="1126" y="248" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="1135.0" y="261.0" width="30" height="30" rx="5"/>
+    <g transform="translate(1140.00, 267.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1302" y="241" width="68" height="15" rx="3" fill="#2563EB"/>
+    <text x="1336.0" y="251.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">KEYWORDS</text>
+    <text x="1175.0" y="280.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Keyword Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="582" y="338" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="591.0" y="351.0" width="30" height="30" rx="5"/>
+    <g transform="translate(596.00, 357.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="752" y="331" width="74" height="15" rx="3" fill="#D97706"/>
+    <text x="789.0" y="341.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">NEGATIVES</text>
+    <text x="631.0" y="369.8" fill="#F8FAFC" font-size="10.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Negative Search Term Exclusion</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="854" y="338" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="863.0" y="351.0" width="30" height="30" rx="5"/>
+    <g transform="translate(868.00, 357.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1020" y="331" width="78" height="15" rx="3" fill="#D97706"/>
+    <text x="1059.0" y="341.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">PLACEMENTS</text>
+    <text x="903.0" y="370.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Placement Exclusion</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="1126" y="338" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="1135.0" y="351.0" width="30" height="30" rx="5"/>
+    <g transform="translate(1140.00, 357.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1292" y="331" width="78" height="15" rx="3" fill="#7C3AED"/>
+    <text x="1331.0" y="341.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">PLANNER API</text>
+    <text x="1175.0" y="370.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Keyword Planer Research</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="582" y="428" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="591.0" y="441.0" width="30" height="30" rx="5"/>
+    <g transform="translate(596.00, 447.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="758" y="421" width="68" height="15" rx="3" fill="#159A35"/>
+    <text x="792.0" y="431.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">GEO SETUP</text>
+    <text x="631.0" y="460.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Location Creation</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="854" y="428" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="863.0" y="441.0" width="30" height="30" rx="5"/>
+    <g transform="translate(868.00, 447.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1024" y="421" width="74" height="15" rx="3" fill="#7C3AED"/>
+    <text x="1061.0" y="431.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">TARGET CPA</text>
+    <text x="903.0" y="460.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Target CPA Adjustment</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="1126" y="428" width="252" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="1135.0" y="441.0" width="30" height="30" rx="5"/>
+    <g transform="translate(1140.00, 447.43) scale(0.1429)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1290" y="421" width="80" height="15" rx="3" fill="#7C3AED"/>
+    <text x="1330.0" y="431.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">TARGET ROAS</text>
+    <text x="1175.0" y="460.0" fill="#F8FAFC" font-size="11.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Target ROAS Adjustment</text>
+  </g>
+
+  <g class="node-group">
+    <rect class="dbt-node" x="582" y="518" width="796" height="56" rx="6"/>
+    <rect class="dbt-node-icon" x="591.0" y="530.0" width="32" height="32" rx="5"/>
+    <g transform="translate(596.00, 536.57) scale(0.1571)">
+      <rect x="60" y="0" width="10" height="10" fill="#ccce44"/><rect x="70" y="0" width="10" height="10" fill="#f8b839"/>
+      <rect x="50" y="10" width="10" height="10" fill="#8ac767"/><rect x="60" y="10" width="10" height="10" fill="#ccce44"/><rect x="70" y="10" width="10" height="10" fill="#f8b839"/><rect x="80" y="10" width="10" height="10" fill="#f18a3a"/>
+      <rect x="40" y="20" width="10" height="10" fill="#65ba8b"/><rect x="50" y="20" width="10" height="10" fill="#8ac767"/><rect x="60" y="20" width="10" height="10" fill="#ccce44"/><rect x="70" y="20" width="10" height="10" fill="#f8b839"/><rect x="80" y="20" width="10" height="10" fill="#f18a3a"/><rect x="90" y="20" width="10" height="10" fill="#e55255"/>
+      <rect x="40" y="30" width="10" height="10" fill="#65ba8b"/><rect x="50" y="30" width="10" height="10" fill="#8ac767"/><rect x="80" y="30" width="10" height="10" fill="#f18a3a"/><rect x="90" y="30" width="10" height="10" fill="#e55255"/>
+      <rect x="30" y="40" width="10" height="10" fill="#5097cf"/><rect x="40" y="40" width="10" height="10" fill="#65ba8b"/><rect x="90" y="40" width="10" height="10" fill="#e55255"/><rect x="100" y="40" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="50" width="10" height="10" fill="#5097cf"/><rect x="40" y="50" width="10" height="10" fill="#65ba8b"/><rect x="90" y="50" width="10" height="10" fill="#e55255"/><rect x="100" y="50" width="10" height="10" fill="#b554b5"/>
+      <rect x="30" y="60" width="10" height="10" fill="#5097cf"/><rect x="40" y="60" width="10" height="10" fill="#65ba8b"/><rect x="90" y="60" width="10" height="10" fill="#e55255"/><rect x="100" y="60" width="10" height="10" fill="#b554b5"/>
+      <rect x="20" y="70" width="10" height="10" fill="#4ca5df"/><rect x="30" y="70" width="10" height="10" fill="#5097cf"/><rect x="100" y="70" width="10" height="10" fill="#b554b5"/><rect x="110" y="70" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="80" width="10" height="10" fill="#4ca5df"/><rect x="30" y="80" width="10" height="10" fill="#5097cf"/><rect x="100" y="80" width="10" height="10" fill="#b554b5"/><rect x="110" y="80" width="10" height="10" fill="#726de9"/>
+      <rect x="20" y="90" width="10" height="10" fill="#4ca5df"/><rect x="30" y="90" width="10" height="10" fill="#5097cf"/><rect x="100" y="90" width="10" height="10" fill="#b554b5"/><rect x="110" y="90" width="10" height="10" fill="#726de9"/>
+      <rect x="10" y="100" width="10" height="10" fill="#48ade8"/><rect x="20" y="100" width="10" height="10" fill="#4ca5df"/><rect x="110" y="100" width="10" height="10" fill="#726de9"/><rect x="120" y="100" width="10" height="10" fill="#4c86f7"/>
+      <rect x="0" y="110" width="10" height="10" fill="#5bbdf7"/><rect x="10" y="110" width="10" height="10" fill="#48ade8"/><rect x="120" y="110" width="10" height="10" fill="#4c86f7"/><rect x="130" y="110" width="10" height="10" fill="#3d97ff"/>
+    </g>
+    <rect x="1256" y="511" width="114" height="15" rx="3" fill="#159A35"/>
+    <text x="1313.0" y="521.2" fill="#FFFFFF" font-size="7.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700" letter-spacing="0.04em" text-anchor="middle">BUDGET &amp; BIDDING</text>
+    <text x="633.0" y="550.5" fill="#F8FAFC" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="700">Budget Creation and Bidding Adjustment</text>
+  </g>
+</svg>
